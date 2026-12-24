@@ -1,0 +1,6 @@
+*.exe
+*.zip
+*.xpi
+*.bak
+*.log
+qBitExplorer-mappings*.json

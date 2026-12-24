@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>qBit Explorer • Settings</title>
+<link rel="stylesheet" href="style.css"><script defer src="settings.js"></script></head>
+<body><main>
+<header><img src="icon.svg" width="48" alt=""><h1>qBit Explorer</h1><small>Firefox &nbsp; / &nbsp; Windows</small></header>
+<section><h2>Web UI</h2><p>Enter the address of your trusted qBittorrent server, including the port and any path prefix.</p>
+<label for="url">Server address</label><div class="line"><input id="url" type="url" placeholder="http://server.example:8080/" spellcheck="false"><button id="probe">Test connection</button></div>
+<p id="serverStatus" role="status">Open the Web UI in another Firefox tab and sign in. You can test before saving.</p></section>
+<section><div class="line"><h2>Folder mappings</h2><button id="import">Import JSON</button><input hidden type="file" id="file" accept=".json"><button id="export">Export JSON</button></div>
+<p>Pair each server path with a folder Windows can open. The Windows helper receives the selected path and its matching folder pair. Use only shares you trust. Testing connects to those shares under your Windows account.</p>
+<div class="row labels"><b>qBittorrent path</b><b>Windows folder</b></div><div id="rows"></div>
+<div class="line"><button id="add">＋ Add folder</button><button id="test">Test folders</button></div></section>
+<footer><span id="status" role="status">Settings stay in this Firefox profile.</span><button id="save">Save settings</button></footer>
+<p>Right-click a torrent to reveal it or open its save folder. Temporary add-ons disappear when Firefox closes. Export your mappings before removing the extension.</p>
+</main></body></html>

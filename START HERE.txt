@@ -1,0 +1,57 @@
+qBit Explorer   /   0.1.1
+Windows 11 x64   +   Firefox 140+   +   standard qBittorrent Web UI
+
+01   Install
+Extract all files. Review the unsigned helper and scripts before use.
+Run Install.cmd as your normal Windows user. No administrator rights
+or server changes are needed. Disable other Web UI menu add-ons first.
+
+02   Install the Firefox extension
+If using a Mozilla-signed release, export your existing mappings first,
+remove any temporary copy and install the signed extension from Mozilla.
+Skip to step 03. Firefox retains signed installs across restarts.
+
+For temporary testing only
+Enter about:debugging#/runtime/this-firefox in the address bar.
+Choose Load Temporary Add-on. Paste the following into File name.
+
+%LOCALAPPDATA%\qBitExplorer\firefox\manifest.json
+
+Firefox removes temporary add-ons on restart. Repeat this step as
+needed. The bundled unpacked extension is unsigned.
+
+03   Connect
+Settings opens automatically on first install. You can also click
+qBit Explorer in Firefox's Extensions menu. Paste your working Web UI
+address including the scheme and port. Leave out credentials, query
+strings and fragments. Only one server at a time is supported.
+
+Enter a folder pair or use Import JSON. Example pair
+
+    qBittorrent path      /downloads
+    Windows folder        \\nas.example\Downloads
+
+Use directories visible from your Windows account. Docker paths must
+match the path INSIDE the container. Use drive subfolders such as
+D:\Media or UNC shares. Use the narrowest practical folders.
+
+Review mapped hosts before testing. Test folders checks reachability,
+not write or delete permissions. Save settings and approve Firefox's
+site permission. Refresh your signed-in qBittorrent tab. Return to
+settings and click Test connection. Export JSON backs up the mappings
+only. Keep this private. Re-import it if Firefox clears the settings.
+
+04   Use
+Right-click a completed torrent in the main list.
+Open file location selects the file or torrent folder in its parent.
+Open save folder opens the configured save directory.
+These may appear similar when Explorer reuses an existing window.
+If a download moved or is incomplete, try Open save folder.
+The commands do not move, remove, or play files.
+
+05   Remove
+Remove the add-on from Firefox, then run Uninstall.cmd. Other helpers
+and the media folders remain untouched.
+
+License: GNU General Public License, version 3 only (GPL-3.0-only).
+See LICENSE, NOTICE.txt and Go-LICENSE.txt. Source and build steps are included.

@@ -1,0 +1,13 @@
+qBit Explorer
+SPDX-License-Identifier: GPL-3.0-only
+
+The original qBit Explorer Firefox extension, Windows helper, installation
+scripts and accompanying project files are licensed under version 3 only
+of the GNU General Public License as published by the Free Software
+Foundation. No permission to use a later GPL version is granted here.
+
+You may redistribute and modify this software under those terms.
+It comes without warranty, including any implied warranty of merchantability
+or fitness for a particular purpose. See LICENSE for the complete terms.
+
+Third-party components retain their own notices and licenses.
